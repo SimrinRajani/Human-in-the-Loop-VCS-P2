@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T20:00:40.789Z",
+  "updated": "2026-11-28T18:59:03.634Z",
   "items": [
     {
       "src": "tldr",
@@ -16,18 +16,18 @@
       "kind": "Daily digest"
     },
     {
-      "src": "tldr",
-      "date": "2026-11-25",
-      "title": "Google Sidebar 🔍, Figma Slides 🖼️, Photoshop Ban 📸",
-      "url": "https://tldr.tech/design/2026-11-25",
-      "kind": "Daily digest"
-    },
-    {
       "src": "designbetter",
       "date": "2026-11-25",
       "title": "Shawn Cheris: Adobe design systems leader on why craft matters more as the floor rises",
       "url": "https://designbetterpodcast.com/p/shawn-cheris",
       "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-11-25",
+      "title": "Google Sidebar 🔍, Figma Slides 🖼️, Photoshop Ban 📸",
+      "url": "https://tldr.tech/design/2026-11-25",
+      "kind": "Daily digest"
     },
     {
       "src": "tldr",
@@ -121,18 +121,18 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-11-13",
-      "title": "How to set up agentic workflows on Expo",
-      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
-      "kind": "Post"
-    },
-    {
       "src": "figma",
       "date": "2026-11-13",
       "title": "AI’s role in the creative process",
       "url": "https://www.figma.com/blog/ai-role-in-the-creative-process/",
       "kind": "Article"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-13",
+      "title": "How to set up agentic workflows on Expo",
+      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
+      "kind": "Post"
     },
     {
       "src": "nng",
@@ -208,35 +208,30 @@
     "ansh": {
       "state": "social"
     },
-    "shape": {
-      "state": "none",
-      "error": "feed had no recent matching posts",
-      "count": 0
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
     },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
     "aiforux": {
-      "state": "ok",
-      "feed": "https://aiforux.substack.com/feed",
-      "count": 4
-    },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
     "designbetter": {
       "state": "ok",
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
+    },
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
     },
     "designlab": {
       "state": "none",
@@ -248,6 +243,16 @@
       "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
+    },
     "designwithai": {
       "state": "none",
       "error": "https://designwithai.beehiiv.com/: no feed link found",
@@ -257,11 +262,6 @@
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
-    },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
     }
   }
 }
