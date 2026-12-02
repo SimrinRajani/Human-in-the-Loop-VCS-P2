@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-01T00:08:09.073Z",
+  "updated": "2026-12-02T09:05:32.896Z",
   "items": [
     {
+      "src": "figma",
+      "date": "2026-12-01",
+      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+      "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+      "kind": "Article"
+    },
+    {
       "src": "tldr",
-      "date": "2026-11-30",
-      "title": "Visa Refresh 💳, WhatsApp eSIMs 🌍, Pinterest AI Controls 🛡️",
-      "url": "https://tldr.tech/design/2026-11-30",
+      "date": "2026-12-01",
+      "title": "X Photo Tools 📸, Google Home Redesign 🏠, Nvidia Piracy Allegations ⚖️",
+      "url": "https://tldr.tech/design/2026-12-01",
       "kind": "Daily digest"
     },
     {
@@ -14,6 +21,13 @@
       "title": "The Design Report 2026",
       "url": "https://designbetterpodcast.com/p/the-design-report-2026",
       "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-11-30",
+      "title": "Visa Refresh 💳, WhatsApp eSIMs 🌍, Pinterest AI Controls 🛡️",
+      "url": "https://tldr.tech/design/2026-11-30",
+      "kind": "Daily digest"
     },
     {
       "src": "tldr",
@@ -27,13 +41,6 @@
       "date": "2026-11-26",
       "title": "Figma Lawsuit ⚖️, Google Flow Clips 🎬, Carling Rebrand 🍺",
       "url": "https://tldr.tech/design/2026-11-26",
-      "kind": "Daily digest"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-11-25",
-      "title": "Google Sidebar 🔍, Figma Slides 🖼️, Photoshop Ban 📸",
-      "url": "https://tldr.tech/design/2026-11-25",
       "kind": "Daily digest"
     },
     {
@@ -79,17 +86,17 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-11-19",
-      "title": "Agentic Workflows with Expo Simulators",
-      "url": "https://expo.dev/blog/agentic-workflows-with-expo-simulators",
-      "kind": "Post"
-    },
-    {
       "src": "aiforux",
       "date": "2026-11-19",
       "title": "A Refresher That UX Teams Can’t Fix Process Alone, Even in the Age of AI",
       "url": "https://aiforux.substack.com/p/a-refresher-that-ux-teams-cant-fix",
+      "kind": "Post"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-19",
+      "title": "Agentic Workflows with Expo Simulators",
+      "url": "https://expo.dev/blog/agentic-workflows-with-expo-simulators",
       "kind": "Post"
     },
     {
@@ -140,13 +147,6 @@
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
-    },
-    {
-      "src": "figma",
-      "date": "2026-11-13",
-      "title": "AI’s role in the creative process",
-      "url": "https://www.figma.com/blog/ai-role-in-the-creative-process/",
-      "kind": "Article"
     },
     {
       "src": "aianddesign",
@@ -213,24 +213,9 @@
       "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
-    },
     "figma": {
       "state": "ok",
       "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
     "designbetter": {
@@ -243,6 +228,26 @@
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
+    },
+    "expo": {
+      "state": "ok",
+      "feed": "https://expo.dev/blog/rss.xml",
+      "count": 4
+    },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "designwithai": {
+      "state": "none",
+      "error": "https://designwithai.beehiiv.com/: no feed link found",
+      "count": 0
+    },
     "shape": {
       "state": "none",
       "error": "https://www.shapeof.ai/: no feed link found",
@@ -252,11 +257,6 @@
       "state": "ok",
       "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
-    },
-    "designwithai": {
-      "state": "none",
-      "error": "https://designwithai.beehiiv.com/: no feed link found",
-      "count": 0
     },
     "uxforai": {
       "state": "none",
