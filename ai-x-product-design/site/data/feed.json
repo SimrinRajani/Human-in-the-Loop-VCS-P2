@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-03T13:33:08.888Z",
+  "updated": "2026-12-04T19:45:09.390Z",
   "items": [
+    {
+      "src": "designbetter",
+      "date": "2026-12-04",
+      "title": "Day 4: Yusaku Kamekura",
+      "url": "https://designbetterpodcast.com/p/day-4-yusaku-kamekura",
+      "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-04",
+      "title": "Mastodon Redesign 🐘, Apple (RED) 🔴, Google Gradients 🌈",
+      "url": "https://tldr.tech/design/2026-12-04",
+      "kind": "Daily digest"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-03",
+      "title": "Day 3: Dieter Rams",
+      "url": "https://designbetterpodcast.com/p/day-3-dieter-rams",
+      "kind": "Episode"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-03",
+      "title": "Day 2: Susan Kare",
+      "url": "https://designbetterpodcast.com/p/day-2-susan-kare",
+      "kind": "Episode"
+    },
+    {
+      "src": "expo",
+      "date": "2026-12-03",
+      "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
+      "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
+      "kind": "Post"
+    },
     {
       "src": "tldr",
       "date": "2026-12-03",
@@ -9,11 +44,11 @@
       "kind": "Daily digest"
     },
     {
-      "src": "figma",
-      "date": "2026-12-02",
-      "title": "How we secure Figma’s multiplayer agent platform",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "kind": "Article"
+      "src": "aianddesign",
+      "date": "2026-12-03",
+      "title": "Double Diamond Dead?, AI Necessary Audit, AI Costs in the UI, Anthropic's Working with AI Report",
+      "url": "29d4bcf5-7898-4470-a2f8-5cb6da252e84",
+      "kind": "Episode"
     },
     {
       "src": "designbetter",
@@ -31,9 +66,9 @@
     },
     {
       "src": "figma",
-      "date": "2026-12-01",
-      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
-      "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+      "date": "2026-12-02",
+      "title": "How we secure Figma’s multiplayer agent platform",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
       "kind": "Article"
     },
     {
@@ -44,25 +79,18 @@
       "kind": "Daily digest"
     },
     {
-      "src": "designbetter",
-      "date": "2026-11-30",
-      "title": "The Design Report 2026",
-      "url": "https://designbetterpodcast.com/p/the-design-report-2026",
-      "kind": "Episode"
+      "src": "figma",
+      "date": "2026-12-01",
+      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+      "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+      "kind": "Article"
     },
     {
-      "src": "tldr",
-      "date": "2026-11-30",
-      "title": "Visa Refresh 💳, WhatsApp eSIMs 🌍, Pinterest AI Controls 🛡️",
-      "url": "https://tldr.tech/design/2026-11-30",
-      "kind": "Daily digest"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-11-25",
-      "title": "Shawn Cheris: Adobe design systems leader on why craft matters more as the floor rises",
-      "url": "https://designbetterpodcast.com/p/shawn-cheris",
-      "kind": "Episode"
+      "src": "aiforux",
+      "date": "2026-11-29",
+      "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
+      "url": "https://aiforux.substack.com/p/november-23-november-29-round-up",
+      "kind": "Post"
     },
     {
       "src": "figma",
@@ -79,13 +107,6 @@
       "kind": "Post"
     },
     {
-      "src": "figma",
-      "date": "2026-11-20",
-      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
-      "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
-      "kind": "Article"
-    },
-    {
       "src": "nng",
       "date": "2026-11-20",
       "title": "Can AI Generate Good Designs from Raw User Data?",
@@ -93,11 +114,11 @@
       "kind": "Article"
     },
     {
-      "src": "designbetter",
+      "src": "figma",
       "date": "2026-11-20",
-      "title": "Design Better 2026 Holiday Gift Guide",
-      "url": "https://designbetterpodcast.com/p/design-better-2026-holiday-gift-guide",
-      "kind": "Episode"
+      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
+      "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
+      "kind": "Article"
     },
     {
       "src": "expo",
@@ -128,11 +149,11 @@
       "kind": "Post"
     },
     {
-      "src": "aiforux",
-      "date": "2026-11-15",
-      "title": "November 9 - November 15 Round Up: Designing for AI Mistakes, AI as Design Material, AI Design Workflows",
-      "url": "https://aiforux.substack.com/p/november-9-november-15-round-up-designing",
-      "kind": "Post"
+      "src": "nng",
+      "date": "2026-11-13",
+      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "expo",
@@ -140,13 +161,6 @@
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
-    },
-    {
-      "src": "nng",
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
     },
     {
       "src": "aianddesign",
@@ -177,25 +191,11 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-10-31",
-      "title": "A WebGPU cat puzzle game shipped in three days on Expo, with an AI agent as the QA team",
-      "url": "https://expo.dev/blog/purrkour-webgpu-typegpu-game-expo-three-days",
-      "kind": "Post"
-    },
-    {
       "src": "nng",
       "date": "2026-10-30",
       "title": "The Role of UX in Agentic Software Factories",
       "url": "https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
-    },
-    {
-      "src": "aianddesign",
-      "date": "2026-10-28",
-      "title": "Structured AI Context, How PMs are Being Affected by AI, A Conversation with Junior Designers",
-      "url": "4225c484-2816-4c7c-8d3c-fc2056794973",
-      "kind": "Episode"
     }
   ],
   "status": {
@@ -208,16 +208,6 @@
     "ansh": {
       "state": "social"
     },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
-    },
     "nng": {
       "state": "ok",
       "feed": "https://www.nngroup.com/feed/rss/",
@@ -228,19 +218,14 @@
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
+    "expo": {
+      "state": "ok",
+      "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
-    },
-    "designlab": {
-      "state": "none",
-      "error": "https://designlab.com/blog: no feed link found",
-      "count": 0
     },
     "shape": {
       "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
+      "error": "feed had no recent matching posts",
       "count": 0
     },
     "tldr": {
@@ -248,19 +233,34 @@
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
-    "uxforai": {
-      "state": "none",
-      "error": "https://uxforai.com/: no feed link found",
-      "count": 0
+    "aiforux": {
+      "state": "ok",
+      "feed": "https://aiforux.substack.com/feed",
+      "count": 4
     },
     "aianddesign": {
       "state": "ok",
       "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
     },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
+    },
     "designwithai": {
       "state": "none",
       "error": "https://designwithai.beehiiv.com/: no feed link found",
+      "count": 0
+    },
+    "uxforai": {
+      "state": "none",
+      "error": "https://uxforai.com/: no feed link found",
+      "count": 0
+    },
+    "designlab": {
+      "state": "none",
+      "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     }
   }
