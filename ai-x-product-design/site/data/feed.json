@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T19:45:09.390Z",
+  "updated": "2026-12-05T19:20:54.883Z",
   "items": [
+    {
+      "src": "designbetter",
+      "date": "2026-12-05",
+      "title": "Day 5: Paula Scher",
+      "url": "https://designbetterpodcast.com/p/day-5-paula-scher",
+      "kind": "Episode"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-04",
+      "title": "The Roundup: 24 Days of Great Design",
+      "url": "https://designbetterpodcast.com/p/the-roundup-24-days-of-great-design",
+      "kind": "Episode"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-04",
@@ -16,25 +30,18 @@
       "kind": "Daily digest"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-03",
-      "title": "Day 3: Dieter Rams",
-      "url": "https://designbetterpodcast.com/p/day-3-dieter-rams",
-      "kind": "Episode"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-03",
-      "title": "Day 2: Susan Kare",
-      "url": "https://designbetterpodcast.com/p/day-2-susan-kare",
-      "kind": "Episode"
-    },
-    {
       "src": "expo",
       "date": "2026-12-03",
       "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
       "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
       "kind": "Post"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-03",
+      "title": "Day 3: Dieter Rams",
+      "url": "https://designbetterpodcast.com/p/day-3-dieter-rams",
+      "kind": "Episode"
     },
     {
       "src": "tldr",
@@ -51,11 +58,11 @@
       "kind": "Episode"
     },
     {
-      "src": "designbetter",
+      "src": "figma",
       "date": "2026-12-02",
-      "title": "Susan Kare: The pioneering designer who gave the Mac a smile",
-      "url": "https://designbetterpodcast.com/p/susan-kare",
-      "kind": "Episode"
+      "title": "How we secure Figma’s multiplayer agent platform",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "kind": "Article"
     },
     {
       "src": "tldr",
@@ -66,9 +73,9 @@
     },
     {
       "src": "figma",
-      "date": "2026-12-02",
-      "title": "How we secure Figma’s multiplayer agent platform",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "date": "2026-12-01",
+      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+      "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
       "kind": "Article"
     },
     {
@@ -77,13 +84,6 @@
       "title": "X Photo Tools 📸, Google Home Redesign 🏠, Nvidia Piracy Allegations ⚖️",
       "url": "https://tldr.tech/design/2026-12-01",
       "kind": "Daily digest"
-    },
-    {
-      "src": "figma",
-      "date": "2026-12-01",
-      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
-      "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
-      "kind": "Article"
     },
     {
       "src": "aiforux",
@@ -107,17 +107,17 @@
       "kind": "Post"
     },
     {
-      "src": "nng",
-      "date": "2026-11-20",
-      "title": "Can AI Generate Good Designs from Raw User Data?",
-      "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
-    },
-    {
       "src": "figma",
       "date": "2026-11-20",
       "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
       "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
+      "kind": "Article"
+    },
+    {
+      "src": "nng",
+      "date": "2026-11-20",
+      "title": "Can AI Generate Good Designs from Raw User Data?",
+      "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
     },
     {
@@ -149,18 +149,18 @@
       "kind": "Post"
     },
     {
-      "src": "nng",
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
-    },
-    {
       "src": "expo",
       "date": "2026-11-13",
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
+    },
+    {
+      "src": "nng",
+      "date": "2026-11-13",
+      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "aianddesign",
@@ -208,14 +208,9 @@
     "ansh": {
       "state": "social"
     },
-    "nng": {
+    "figma": {
       "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
-      "count": 4
-    },
-    "designbetter": {
-      "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
     "expo": {
@@ -223,30 +218,35 @@
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "shape": {
+    "nng": {
+      "state": "ok",
+      "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
+    },
+    "designlab": {
       "state": "none",
-      "error": "feed had no recent matching posts",
+      "error": "https://designlab.com/blog: no feed link found",
       "count": 0
+    },
+    "designbetter": {
+      "state": "ok",
+      "feed": "https://designbetterpodcast.com/feed",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
     },
     "tldr": {
       "state": "ok",
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
-    "aiforux": {
-      "state": "ok",
-      "feed": "https://aiforux.substack.com/feed",
-      "count": 4
-    },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
-    },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
     },
     "designwithai": {
       "state": "none",
@@ -258,10 +258,10 @@
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
     },
-    "designlab": {
-      "state": "none",
-      "error": "https://designlab.com/blog: no feed link found",
-      "count": 0
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
     }
   }
 }
