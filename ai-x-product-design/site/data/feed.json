@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T19:20:54.883Z",
+  "updated": "2026-12-06T19:21:27.284Z",
   "items": [
+    {
+      "src": "designbetter",
+      "date": "2026-12-06",
+      "title": "Day 6: Jonathan Hoefler",
+      "url": "https://designbetterpodcast.com/p/day-6-jonathan-hoefler",
+      "kind": "Episode"
+    },
+    {
+      "src": "aiforux",
+      "date": "2026-12-06",
+      "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
+      "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
+      "kind": "Post"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-05",
@@ -35,13 +49,6 @@
       "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
       "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
       "kind": "Post"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-03",
-      "title": "Day 3: Dieter Rams",
-      "url": "https://designbetterpodcast.com/p/day-3-dieter-rams",
-      "kind": "Episode"
     },
     {
       "src": "tldr",
@@ -142,13 +149,6 @@
       "kind": "Episode"
     },
     {
-      "src": "aiforux",
-      "date": "2026-11-17",
-      "title": "Prototypes Have Always Been The Most Effective Specification. Here’s How To Do It Better In The Age of AI.",
-      "url": "https://aiforux.substack.com/p/prototypes-have-always-been-the-most",
-      "kind": "Post"
-    },
-    {
       "src": "expo",
       "date": "2026-11-13",
       "title": "How to set up agentic workflows on Expo",
@@ -208,14 +208,39 @@
     "ansh": {
       "state": "social"
     },
-    "figma": {
+    "shape": {
+      "state": "none",
+      "error": "feed had no recent matching posts",
+      "count": 0
+    },
+    "designbetter": {
       "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
+      "count": 4
+    },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "ok",
+      "feed": "https://aiforux.substack.com/feed",
+      "count": 4
+    },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
     },
     "nng": {
@@ -228,26 +253,6 @@
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
-    "designbetter": {
-      "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
-      "count": 4
-    },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
-    "shape": {
-      "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
-      "count": 0
-    },
     "designwithai": {
       "state": "none",
       "error": "https://designwithai.beehiiv.com/: no feed link found",
@@ -257,11 +262,6 @@
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
-    },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
     }
   }
 }
