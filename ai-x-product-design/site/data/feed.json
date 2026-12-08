@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-06T19:21:27.284Z",
+  "updated": "2026-12-08T00:34:12.443Z",
   "items": [
     {
+      "src": "tldr",
+      "date": "2026-12-07",
+      "title": "Spotify Wrapped 🎧, Figma in ChatGPT 🎨, WordPress AI Design 🌐",
+      "url": "https://tldr.tech/design/2026-12-07",
+      "kind": "Daily digest"
+    },
+    {
       "src": "designbetter",
-      "date": "2026-12-06",
-      "title": "Day 6: Jonathan Hoefler",
-      "url": "https://designbetterpodcast.com/p/day-6-jonathan-hoefler",
+      "date": "2026-12-07",
+      "title": "Day 7: Eileen Fisher",
+      "url": "https://designbetterpodcast.com/p/day-7-eileen-fisher",
       "kind": "Episode"
     },
     {
@@ -17,23 +24,16 @@
     },
     {
       "src": "designbetter",
+      "date": "2026-12-06",
+      "title": "Day 6: Jonathan Hoefler",
+      "url": "https://designbetterpodcast.com/p/day-6-jonathan-hoefler",
+      "kind": "Episode"
+    },
+    {
+      "src": "designbetter",
       "date": "2026-12-05",
       "title": "Day 5: Paula Scher",
       "url": "https://designbetterpodcast.com/p/day-5-paula-scher",
-      "kind": "Episode"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-04",
-      "title": "The Roundup: 24 Days of Great Design",
-      "url": "https://designbetterpodcast.com/p/the-roundup-24-days-of-great-design",
-      "kind": "Episode"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-04",
-      "title": "Day 4: Yusaku Kamekura",
-      "url": "https://designbetterpodcast.com/p/day-4-yusaku-kamekura",
       "kind": "Episode"
     },
     {
@@ -44,11 +44,11 @@
       "kind": "Daily digest"
     },
     {
-      "src": "expo",
-      "date": "2026-12-03",
-      "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
-      "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
-      "kind": "Post"
+      "src": "designbetter",
+      "date": "2026-12-04",
+      "title": "The Roundup: 24 Days of Great Design",
+      "url": "https://designbetterpodcast.com/p/the-roundup-24-days-of-great-design",
+      "kind": "Episode"
     },
     {
       "src": "tldr",
@@ -56,6 +56,13 @@
       "title": "Cursor Rebrand 💻, Apple Replay 🎵, Windows Search Redesign 🔎",
       "url": "https://tldr.tech/design/2026-12-03",
       "kind": "Daily digest"
+    },
+    {
+      "src": "expo",
+      "date": "2026-12-03",
+      "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
+      "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
+      "kind": "Post"
     },
     {
       "src": "aianddesign",
@@ -84,13 +91,6 @@
       "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
       "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
       "kind": "Article"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-01",
-      "title": "X Photo Tools 📸, Google Home Redesign 🏠, Nvidia Piracy Allegations ⚖️",
-      "url": "https://tldr.tech/design/2026-12-01",
-      "kind": "Daily digest"
     },
     {
       "src": "aiforux",
@@ -128,17 +128,17 @@
       "kind": "Article"
     },
     {
-      "src": "expo",
-      "date": "2026-11-19",
-      "title": "Agentic Workflows with Expo Simulators",
-      "url": "https://expo.dev/blog/agentic-workflows-with-expo-simulators",
-      "kind": "Post"
-    },
-    {
       "src": "aiforux",
       "date": "2026-11-19",
       "title": "A Refresher That UX Teams Can’t Fix Process Alone, Even in the Age of AI",
       "url": "https://aiforux.substack.com/p/a-refresher-that-ux-teams-cant-fix",
+      "kind": "Post"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-19",
+      "title": "Agentic Workflows with Expo Simulators",
+      "url": "https://expo.dev/blog/agentic-workflows-with-expo-simulators",
       "kind": "Post"
     },
     {
@@ -149,18 +149,18 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-11-13",
-      "title": "How to set up agentic workflows on Expo",
-      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
-      "kind": "Post"
-    },
-    {
       "src": "nng",
       "date": "2026-11-13",
       "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
       "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-13",
+      "title": "How to set up agentic workflows on Expo",
+      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
+      "kind": "Post"
     },
     {
       "src": "aianddesign",
@@ -208,29 +208,9 @@
     "ansh": {
       "state": "social"
     },
-    "shape": {
-      "state": "none",
-      "error": "feed had no recent matching posts",
-      "count": 0
-    },
-    "designbetter": {
-      "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
-      "count": 4
-    },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
-    },
     "figma": {
       "state": "ok",
       "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "ok",
-      "feed": "https://aiforux.substack.com/feed",
       "count": 4
     },
     "tldr": {
@@ -238,14 +218,19 @@
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
-    },
     "nng": {
       "state": "ok",
       "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
+    },
+    "designbetter": {
+      "state": "ok",
+      "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
     "designlab": {
@@ -253,10 +238,25 @@
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
+    },
+    "expo": {
+      "state": "ok",
+      "feed": "https://expo.dev/blog/rss.xml",
+      "count": 4
+    },
     "designwithai": {
       "state": "none",
       "error": "https://designwithai.beehiiv.com/: no feed link found",
       "count": 0
+    },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
     },
     "uxforai": {
       "state": "none",
