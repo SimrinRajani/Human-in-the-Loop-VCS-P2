@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-08T00:34:12.443Z",
+  "updated": "2026-12-08T22:26:59.712Z",
   "items": [
     {
+      "src": "designbetter",
+      "date": "2026-12-08",
+      "title": "Day 8: W. E. B. Du Bois",
+      "url": "https://designbetterpodcast.com/p/day-8-w-e-b-du-bois",
+      "kind": "Episode"
+    },
+    {
       "src": "tldr",
-      "date": "2026-12-07",
-      "title": "Spotify Wrapped 🎧, Figma in ChatGPT 🎨, WordPress AI Design 🌐",
-      "url": "https://tldr.tech/design/2026-12-07",
+      "date": "2026-12-08",
+      "title": "App Store Awards 🏆, Mushroom Cases 🍄, Apple AI Agents 🤖",
+      "url": "https://tldr.tech/design/2026-12-08",
       "kind": "Daily digest"
+    },
+    {
+      "src": "aianddesign",
+      "date": "2026-12-08",
+      "title": "The Two Frontiers of Intelligence, AI Forms, How to Use AI for Creative Work",
+      "url": "ebfb096a-692d-4f66-b725-6e22a224afb1",
+      "kind": "Episode"
     },
     {
       "src": "designbetter",
@@ -16,11 +30,11 @@
       "kind": "Episode"
     },
     {
-      "src": "aiforux",
-      "date": "2026-12-06",
-      "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
-      "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-      "kind": "Post"
+      "src": "tldr",
+      "date": "2026-12-07",
+      "title": "Spotify Wrapped 🎧, Figma in ChatGPT 🎨, WordPress AI Design 🌐",
+      "url": "https://tldr.tech/design/2026-12-07",
+      "kind": "Daily digest"
     },
     {
       "src": "designbetter",
@@ -28,6 +42,13 @@
       "title": "Day 6: Jonathan Hoefler",
       "url": "https://designbetterpodcast.com/p/day-6-jonathan-hoefler",
       "kind": "Episode"
+    },
+    {
+      "src": "aiforux",
+      "date": "2026-12-06",
+      "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
+      "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
+      "kind": "Post"
     },
     {
       "src": "designbetter",
@@ -44,11 +65,11 @@
       "kind": "Daily digest"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-04",
-      "title": "The Roundup: 24 Days of Great Design",
-      "url": "https://designbetterpodcast.com/p/the-roundup-24-days-of-great-design",
-      "kind": "Episode"
+      "src": "expo",
+      "date": "2026-12-03",
+      "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
+      "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
+      "kind": "Post"
     },
     {
       "src": "tldr",
@@ -56,13 +77,6 @@
       "title": "Cursor Rebrand 💻, Apple Replay 🎵, Windows Search Redesign 🔎",
       "url": "https://tldr.tech/design/2026-12-03",
       "kind": "Daily digest"
-    },
-    {
-      "src": "expo",
-      "date": "2026-12-03",
-      "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
-      "url": "https://expo.dev/blog/qa-swarm-expo-simulators-business-app",
-      "kind": "Post"
     },
     {
       "src": "aianddesign",
@@ -77,13 +91,6 @@
       "title": "How we secure Figma’s multiplayer agent platform",
       "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
       "kind": "Article"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-02",
-      "title": "Canva MCP 🎨, Pantone Aqua Splash 🌊, iPhone 18e Rumor 📱",
-      "url": "https://tldr.tech/design/2026-12-02",
-      "kind": "Daily digest"
     },
     {
       "src": "figma",
@@ -114,13 +121,6 @@
       "kind": "Post"
     },
     {
-      "src": "figma",
-      "date": "2026-11-20",
-      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
-      "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
-      "kind": "Article"
-    },
-    {
       "src": "nng",
       "date": "2026-11-20",
       "title": "Can AI Generate Good Designs from Raw User Data?",
@@ -128,17 +128,24 @@
       "kind": "Article"
     },
     {
-      "src": "aiforux",
-      "date": "2026-11-19",
-      "title": "A Refresher That UX Teams Can’t Fix Process Alone, Even in the Age of AI",
-      "url": "https://aiforux.substack.com/p/a-refresher-that-ux-teams-cant-fix",
-      "kind": "Post"
+      "src": "figma",
+      "date": "2026-11-20",
+      "title": "Workflow lab: Turning context into a plan with Specs and the Figma agent",
+      "url": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
+      "kind": "Article"
     },
     {
       "src": "expo",
       "date": "2026-11-19",
       "title": "Agentic Workflows with Expo Simulators",
       "url": "https://expo.dev/blog/agentic-workflows-with-expo-simulators",
+      "kind": "Post"
+    },
+    {
+      "src": "aiforux",
+      "date": "2026-11-19",
+      "title": "A Refresher That UX Teams Can’t Fix Process Alone, Even in the Age of AI",
+      "url": "https://aiforux.substack.com/p/a-refresher-that-ux-teams-cant-fix",
       "kind": "Post"
     },
     {
@@ -184,13 +191,6 @@
       "kind": "Article"
     },
     {
-      "src": "aianddesign",
-      "date": "2026-11-04",
-      "title": "Illegible Design Systems, MIT Predicts Your Next Words, Experts Follow AI, and guest Nicole Donnelly",
-      "url": "a01baeb6-956a-4c02-8bf2-3db7e2c97ae8",
-      "kind": "Episode"
-    },
-    {
       "src": "nng",
       "date": "2026-10-30",
       "title": "The Role of UX in Agentic Software Factories",
@@ -208,24 +208,14 @@
     "ansh": {
       "state": "social"
     },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
     "nng": {
       "state": "ok",
       "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
+    "expo": {
+      "state": "ok",
+      "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
     "designbetter": {
@@ -233,20 +223,30 @@
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
+    },
     "designlab": {
       "state": "none",
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
+    },
     "shape": {
       "state": "none",
       "error": "https://www.shapeof.ai/: no feed link found",
       "count": 0
-    },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
     },
     "designwithai": {
       "state": "none",
