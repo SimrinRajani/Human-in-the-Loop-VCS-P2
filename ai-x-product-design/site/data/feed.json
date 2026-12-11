@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T01:33:20.337Z",
+  "updated": "2026-12-11T04:28:06.243Z",
   "items": [
+    {
+      "src": "designbetter",
+      "date": "2026-12-10",
+      "title": "Day 10: David Kelley",
+      "url": "https://designbetterpodcast.com/p/day-10-david-kelley",
+      "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-10",
+      "title": "Nano Banana 3 🍌, Apple Interactive Video 🎮, YouTube Redesign 📱",
+      "url": "https://tldr.tech/design/2026-12-10",
+      "kind": "Daily digest"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-09",
@@ -16,6 +30,13 @@
       "kind": "Episode"
     },
     {
+      "src": "tldr",
+      "date": "2026-12-09",
+      "title": "Teams Side Chats 💬, Samsung Live Alerts 📱, Apple TV Screensavers 📺",
+      "url": "https://tldr.tech/design/2026-12-09",
+      "kind": "Daily digest"
+    },
+    {
       "src": "figma",
       "date": "2026-12-09",
       "title": "How leaders are approaching AI adoption that endures",
@@ -28,13 +49,6 @@
       "title": "Inside a Figma PM’s AI toolkit",
       "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
       "kind": "Article"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-09",
-      "title": "Teams Side Chats 💬, Samsung Live Alerts 📱, Apple TV Screensavers 📺",
-      "url": "https://tldr.tech/design/2026-12-09",
-      "kind": "Daily digest"
     },
     {
       "src": "designbetter",
@@ -58,13 +72,6 @@
       "kind": "Episode"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-07",
-      "title": "Day 7: Eileen Fisher",
-      "url": "https://designbetterpodcast.com/p/day-7-eileen-fisher",
-      "kind": "Episode"
-    },
-    {
       "src": "tldr",
       "date": "2026-12-07",
       "title": "Spotify Wrapped 🎧, Figma in ChatGPT 🎨, WordPress AI Design 🌐",
@@ -77,13 +84,6 @@
       "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
       "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
       "kind": "Post"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-04",
-      "title": "Mastodon Redesign 🐘, Apple (RED) 🔴, Google Gradients 🌈",
-      "url": "https://tldr.tech/design/2026-12-04",
-      "kind": "Daily digest"
     },
     {
       "src": "expo",
@@ -208,34 +208,14 @@
     "ansh": {
       "state": "social"
     },
-    "designbetter": {
-      "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
-      "count": 4
-    },
-    "shape": {
-      "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
-      "count": 0
-    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "figma": {
+    "designbetter": {
       "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
-      "count": 4
-    },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
+      "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
     "nng": {
@@ -243,14 +223,34 @@
       "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
+    },
     "designlab": {
       "state": "none",
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
+    },
     "aianddesign": {
       "state": "ok",
       "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
+    },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
     "designwithai": {
