@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-11T04:28:06.243Z",
+  "updated": "2026-12-12T04:17:52.693Z",
   "items": [
+    {
+      "src": "nng",
+      "date": "2026-12-11",
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-11",
+      "title": "Day 11: Paul Rand",
+      "url": "https://designbetterpodcast.com/p/day-11-paul-rand",
+      "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-11",
+      "title": "Canva Cora 🎨, Anything App Shutdown 🛑, YouTube Font 🔤",
+      "url": "https://tldr.tech/design/2026-12-11",
+      "kind": "Daily digest"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-10",
@@ -51,13 +72,6 @@
       "kind": "Article"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-08",
-      "title": "Day 8: W. E. B. Du Bois",
-      "url": "https://designbetterpodcast.com/p/day-8-w-e-b-du-bois",
-      "kind": "Episode"
-    },
-    {
       "src": "tldr",
       "date": "2026-12-08",
       "title": "App Store Awards 🏆, Mushroom Cases 🍄, Apple AI Agents 🤖",
@@ -70,13 +84,6 @@
       "title": "The Two Frontiers of Intelligence, AI Forms, How to Use AI for Creative Work",
       "url": "ebfb096a-692d-4f66-b725-6e22a224afb1",
       "kind": "Episode"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-07",
-      "title": "Spotify Wrapped 🎧, Figma in ChatGPT 🎨, WordPress AI Design 🌐",
-      "url": "https://tldr.tech/design/2026-12-07",
-      "kind": "Daily digest"
     },
     {
       "src": "aiforux",
@@ -156,18 +163,18 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-11-13",
-      "title": "How to set up agentic workflows on Expo",
-      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
-      "kind": "Post"
-    },
-    {
       "src": "nng",
       "date": "2026-11-13",
       "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
       "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-13",
+      "title": "How to set up agentic workflows on Expo",
+      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
+      "kind": "Post"
     },
     {
       "src": "aianddesign",
@@ -189,13 +196,6 @@
       "title": "Agent Harness: Definition",
       "url": "https://www.nngroup.com/articles/agent-harness/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
-    },
-    {
-      "src": "nng",
-      "date": "2026-10-30",
-      "title": "The Role of UX in Agentic Software Factories",
-      "url": "https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
     }
   ],
   "status": {
@@ -208,6 +208,11 @@
     "ansh": {
       "state": "social"
     },
+    "nng": {
+      "state": "ok",
+      "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
+    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
@@ -218,19 +223,14 @@
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
-    "nng": {
-      "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
     "tldr": {
       "state": "ok",
       "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
     "designlab": {
@@ -243,20 +243,20 @@
       "error": "https://www.shapeof.ai/: no feed link found",
       "count": 0
     },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
+    "designwithai": {
+      "state": "none",
+      "error": "https://designwithai.beehiiv.com/: no feed link found",
+      "count": 0
     },
     "figma": {
       "state": "ok",
       "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
-    "designwithai": {
-      "state": "none",
-      "error": "https://designwithai.beehiiv.com/: no feed link found",
-      "count": 0
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
     },
     "uxforai": {
       "state": "none",
