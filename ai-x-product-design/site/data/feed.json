@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T04:17:52.693Z",
+  "updated": "2026-12-13T02:59:30.712Z",
   "items": [
     {
-      "src": "nng",
-      "date": "2026-12-11",
-      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
+      "src": "designbetter",
+      "date": "2026-12-12",
+      "title": "Day 12: John Maeda",
+      "url": "https://designbetterpodcast.com/p/day-12-john-maeda",
+      "kind": "Episode"
     },
     {
       "src": "designbetter",
@@ -23,6 +23,13 @@
       "kind": "Daily digest"
     },
     {
+      "src": "nng",
+      "date": "2026-12-11",
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
+    },
+    {
       "src": "designbetter",
       "date": "2026-12-10",
       "title": "Day 10: David Kelley",
@@ -30,31 +37,17 @@
       "kind": "Episode"
     },
     {
+      "src": "aiforux",
+      "date": "2026-12-10",
+      "title": "One Way vs. Two Way Doors In The Age of AI: Here’s The Checklist",
+      "url": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
+      "kind": "Post"
+    },
+    {
       "src": "tldr",
       "date": "2026-12-10",
       "title": "Nano Banana 3 🍌, Apple Interactive Video 🎮, YouTube Redesign 📱",
       "url": "https://tldr.tech/design/2026-12-10",
-      "kind": "Daily digest"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-09",
-      "title": "Day 9: Charley Harper",
-      "url": "https://designbetterpodcast.com/p/day-9-charley-harper",
-      "kind": "Episode"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-09",
-      "title": "David Carson: Rule-breaking graphic designer on turning off the guides, being open to mistakes, and never showing a client the version you hate",
-      "url": "https://designbetterpodcast.com/p/david-carson",
-      "kind": "Episode"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-09",
-      "title": "Teams Side Chats 💬, Samsung Live Alerts 📱, Apple TV Screensavers 📺",
-      "url": "https://tldr.tech/design/2026-12-09",
       "kind": "Daily digest"
     },
     {
@@ -70,6 +63,20 @@
       "title": "Inside a Figma PM’s AI toolkit",
       "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
       "kind": "Article"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-09",
+      "title": "Day 9: Charley Harper",
+      "url": "https://designbetterpodcast.com/p/day-9-charley-harper",
+      "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-09",
+      "title": "Teams Side Chats 💬, Samsung Live Alerts 📱, Apple TV Screensavers 📺",
+      "url": "https://tldr.tech/design/2026-12-09",
+      "kind": "Daily digest"
     },
     {
       "src": "tldr",
@@ -149,13 +156,6 @@
       "kind": "Post"
     },
     {
-      "src": "aiforux",
-      "date": "2026-11-19",
-      "title": "A Refresher That UX Teams Can’t Fix Process Alone, Even in the Age of AI",
-      "url": "https://aiforux.substack.com/p/a-refresher-that-ux-teams-cant-fix",
-      "kind": "Post"
-    },
-    {
       "src": "aianddesign",
       "date": "2026-11-18",
       "title": "What Your Machines Should Do with Stefanie Hutka",
@@ -163,18 +163,18 @@
       "kind": "Episode"
     },
     {
-      "src": "nng",
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
-    },
-    {
       "src": "expo",
       "date": "2026-11-13",
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
+    },
+    {
+      "src": "nng",
+      "date": "2026-11-13",
+      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "aianddesign",
@@ -208,14 +208,19 @@
     "ansh": {
       "state": "social"
     },
-    "nng": {
-      "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
-      "count": 4
+    "shape": {
+      "state": "none",
+      "error": "feed had no recent matching posts",
+      "count": 0
     },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
+      "count": 4
+    },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
     "designbetter": {
@@ -224,8 +229,8 @@
       "count": 4
     },
     "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
+      "state": "ok",
+      "feed": "https://aiforux.substack.com/feed",
       "count": 4
     },
     "tldr": {
@@ -233,30 +238,25 @@
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
+    },
     "designlab": {
       "state": "none",
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
-    "shape": {
-      "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
-      "count": 0
+    "nng": {
+      "state": "ok",
+      "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
     },
     "designwithai": {
       "state": "none",
       "error": "https://designwithai.beehiiv.com/: no feed link found",
       "count": 0
-    },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
     },
     "uxforai": {
       "state": "none",
