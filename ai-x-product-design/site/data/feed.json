@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-13T02:59:30.712Z",
+  "updated": "2026-12-14T02:31:10.232Z",
   "items": [
+    {
+      "src": "aiforux",
+      "date": "2026-12-13",
+      "title": "December 7 - December 13 Round Up: Prompt-Driven Design, AI Decision Checklists, Building Your Own Tools",
+      "url": "https://aiforux.substack.com/p/december-7-december-13-round-up-prompt",
+      "kind": "Post"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-12",
       "title": "Day 12: John Maeda",
       "url": "https://designbetterpodcast.com/p/day-12-john-maeda",
       "kind": "Episode"
+    },
+    {
+      "src": "nng",
+      "date": "2026-12-11",
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "designbetter",
@@ -21,13 +35,6 @@
       "title": "Canva Cora 🎨, Anything App Shutdown 🛑, YouTube Font 🔤",
       "url": "https://tldr.tech/design/2026-12-11",
       "kind": "Daily digest"
-    },
-    {
-      "src": "nng",
-      "date": "2026-12-11",
-      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
-      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
     },
     {
       "src": "designbetter",
@@ -51,20 +58,6 @@
       "kind": "Daily digest"
     },
     {
-      "src": "figma",
-      "date": "2026-12-09",
-      "title": "How leaders are approaching AI adoption that endures",
-      "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
-      "kind": "Article"
-    },
-    {
-      "src": "figma",
-      "date": "2026-12-09",
-      "title": "Inside a Figma PM’s AI toolkit",
-      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-      "kind": "Article"
-    },
-    {
       "src": "designbetter",
       "date": "2026-12-09",
       "title": "Day 9: Charley Harper",
@@ -77,6 +70,20 @@
       "title": "Teams Side Chats 💬, Samsung Live Alerts 📱, Apple TV Screensavers 📺",
       "url": "https://tldr.tech/design/2026-12-09",
       "kind": "Daily digest"
+    },
+    {
+      "src": "figma",
+      "date": "2026-12-09",
+      "title": "How leaders are approaching AI adoption that endures",
+      "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+      "kind": "Article"
+    },
+    {
+      "src": "figma",
+      "date": "2026-12-09",
+      "title": "Inside a Figma PM’s AI toolkit",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "kind": "Article"
     },
     {
       "src": "tldr",
@@ -135,13 +142,6 @@
       "kind": "Post"
     },
     {
-      "src": "aiforux",
-      "date": "2026-11-22",
-      "title": "November 16 - November 22 Round Up: Who’s Making Sure It’s Usable, AI-First Design Systems, Prototypes As Specifications",
-      "url": "https://aiforux.substack.com/p/november-16-november-22-round-up",
-      "kind": "Post"
-    },
-    {
       "src": "nng",
       "date": "2026-11-20",
       "title": "Can AI Generate Good Designs from Raw User Data?",
@@ -163,18 +163,18 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-11-13",
-      "title": "How to set up agentic workflows on Expo",
-      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
-      "kind": "Post"
-    },
-    {
       "src": "nng",
       "date": "2026-11-13",
       "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
       "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-13",
+      "title": "How to set up agentic workflows on Expo",
+      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
+      "kind": "Post"
     },
     {
       "src": "aianddesign",
@@ -213,14 +213,14 @@
       "error": "feed had no recent matching posts",
       "count": 0
     },
+    "nng": {
+      "state": "ok",
+      "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
+    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
-    },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
     "designbetter": {
@@ -238,29 +238,29 @@
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
-    },
     "designlab": {
       "state": "none",
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
-    "nng": {
+    "aianddesign": {
       "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
     },
-    "designwithai": {
-      "state": "none",
-      "error": "https://designwithai.beehiiv.com/: no feed link found",
-      "count": 0
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
     },
     "uxforai": {
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
+      "count": 0
+    },
+    "designwithai": {
+      "state": "none",
+      "error": "https://designwithai.beehiiv.com/: no feed link found",
       "count": 0
     }
   }
