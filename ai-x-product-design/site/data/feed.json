@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-15T08:44:05.656Z",
+  "updated": "2026-12-16T05:04:25.211Z",
   "items": [
+    {
+      "src": "designbetter",
+      "date": "2026-12-15",
+      "title": "Day 15: Irene Au",
+      "url": "https://designbetterpodcast.com/p/day-15-irene-au",
+      "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-15",
+      "title": "Apple Music Selfie Sing 🎤, OpenAI Skydive 🪂, Devin’s $3B Funding 💰",
+      "url": "https://tldr.tech/design/2026-12-15",
+      "kind": "Daily digest"
+    },
+    {
+      "src": "figma",
+      "date": "2026-12-15",
+      "title": "9 updates that change how you work with the Figma agent",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "kind": "Article"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-14",
@@ -51,25 +72,11 @@
       "kind": "Article"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-11",
-      "title": "Day 11: Paul Rand",
-      "url": "https://designbetterpodcast.com/p/day-11-paul-rand",
-      "kind": "Episode"
-    },
-    {
       "src": "tldr",
       "date": "2026-12-11",
       "title": "Canva Cora 🎨, Anything App Shutdown 🛑, YouTube Font 🔤",
       "url": "https://tldr.tech/design/2026-12-11",
       "kind": "Daily digest"
-    },
-    {
-      "src": "aiforux",
-      "date": "2026-12-10",
-      "title": "One Way vs. Two Way Doors In The Age of AI: Here’s The Checklist",
-      "url": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
-      "kind": "Post"
     },
     {
       "src": "tldr",
@@ -79,11 +86,11 @@
       "kind": "Daily digest"
     },
     {
-      "src": "tldr",
-      "date": "2026-12-09",
-      "title": "Teams Side Chats 💬, Samsung Live Alerts 📱, Apple TV Screensavers 📺",
-      "url": "https://tldr.tech/design/2026-12-09",
-      "kind": "Daily digest"
+      "src": "aiforux",
+      "date": "2026-12-10",
+      "title": "One Way vs. Two Way Doors In The Age of AI: Here’s The Checklist",
+      "url": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
+      "kind": "Post"
     },
     {
       "src": "figma",
@@ -128,13 +135,6 @@
       "kind": "Episode"
     },
     {
-      "src": "figma",
-      "date": "2026-12-02",
-      "title": "How we secure Figma’s multiplayer agent platform",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "kind": "Article"
-    },
-    {
       "src": "aiforux",
       "date": "2026-11-29",
       "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
@@ -163,18 +163,18 @@
       "kind": "Episode"
     },
     {
-      "src": "nng",
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
-    },
-    {
       "src": "expo",
       "date": "2026-11-13",
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
+    },
+    {
+      "src": "nng",
+      "date": "2026-11-13",
+      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "aianddesign",
@@ -208,14 +208,9 @@
     "ansh": {
       "state": "social"
     },
-    "shape": {
-      "state": "none",
-      "error": "feed had no recent matching posts",
-      "count": 0
-    },
-    "nng": {
+    "expo": {
       "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
+      "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
     "designbetter": {
@@ -223,14 +218,9 @@
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
-    "aiforux": {
+    "nng": {
       "state": "ok",
-      "feed": "https://aiforux.substack.com/feed",
-      "count": 4
-    },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
+      "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
     "tldr": {
@@ -238,19 +228,29 @@
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
+    },
     "designlab": {
       "state": "none",
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
     },
     "figma": {
       "state": "ok",
       "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
+    },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
     },
     "designwithai": {
