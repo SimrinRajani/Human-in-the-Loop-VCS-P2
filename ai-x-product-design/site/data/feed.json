@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-16T20:19:59.003Z",
+  "updated": "2026-12-17T17:14:23.753Z",
   "items": [
+    {
+      "src": "tldr",
+      "date": "2026-12-17",
+      "title": "Google Flow Update 🎬, Adobe AI Off Switch 🎛️, New Euro Banknotes 💶",
+      "url": "https://tldr.tech/design/2026-12-17",
+      "kind": "Daily digest"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-17",
+      "title": "Day 17: Ellen Lupton (also, see how we made the calendar)",
+      "url": "https://designbetterpodcast.com/p/day-17-ellen-lupton-also-see-how",
+      "kind": "Episode"
+    },
+    {
+      "src": "aianddesign",
+      "date": "2026-12-17",
+      "title": "The Business Value of Design, Grading Our 2026 Predictions, Top Five Takeaways of 2026",
+      "url": "c01e1f21-cd02-49ff-acee-e1b8688dbab8",
+      "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-16",
+      "title": "Apple Watch Redesign ⌚, F1’s 2028 AI Rules 🏎️, Hercules Raises $41M 💰",
+      "url": "https://tldr.tech/design/2026-12-16",
+      "kind": "Daily digest"
+    },
     {
       "src": "expo",
       "date": "2026-12-16",
@@ -24,17 +52,10 @@
     },
     {
       "src": "tldr",
-      "date": "2026-12-16",
-      "title": "Apple Watch Redesign ⌚, F1’s 2028 AI Rules 🏎️, Hercules Raises $41M 💰",
-      "url": "https://tldr.tech/design/2026-12-16",
-      "kind": "Daily digest"
-    },
-    {
-      "src": "figma",
       "date": "2026-12-15",
-      "title": "9 updates that change how you work with the Figma agent",
-      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
-      "kind": "Article"
+      "title": "Apple Music Selfie Sing 🎤, OpenAI Skydive 🪂, Devin’s $3B Funding 💰",
+      "url": "https://tldr.tech/design/2026-12-15",
+      "kind": "Daily digest"
     },
     {
       "src": "designbetter",
@@ -44,10 +65,17 @@
       "kind": "Episode"
     },
     {
-      "src": "tldr",
+      "src": "figma",
       "date": "2026-12-15",
-      "title": "Apple Music Selfie Sing 🎤, OpenAI Skydive 🪂, Devin’s $3B Funding 💰",
-      "url": "https://tldr.tech/design/2026-12-15",
+      "title": "9 updates that change how you work with the Figma agent",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "kind": "Article"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-14",
+      "title": "Android Auto Redesign 🚘, Figma Prototypes 🛠️, All-Glass iPhone Patent 📱",
+      "url": "https://tldr.tech/design/2026-12-14",
       "kind": "Daily digest"
     },
     {
@@ -58,32 +86,11 @@
       "kind": "Article"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-14",
-      "title": "Day 14: Jessica Hische",
-      "url": "https://designbetterpodcast.com/p/day-14-jessica-hische",
-      "kind": "Episode"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-14",
-      "title": "Android Auto Redesign 🚘, Figma Prototypes 🛠️, All-Glass iPhone Patent 📱",
-      "url": "https://tldr.tech/design/2026-12-14",
-      "kind": "Daily digest"
-    },
-    {
       "src": "aiforux",
       "date": "2026-12-13",
       "title": "December 7 - December 13 Round Up: Prompt-Driven Design, AI Decision Checklists, Building Your Own Tools",
       "url": "https://aiforux.substack.com/p/december-7-december-13-round-up-prompt",
       "kind": "Post"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-11",
-      "title": "Canva Cora 🎨, Anything App Shutdown 🛑, YouTube Font 🔤",
-      "url": "https://tldr.tech/design/2026-12-11",
-      "kind": "Daily digest"
     },
     {
       "src": "nng",
@@ -184,13 +191,6 @@
       "kind": "Article"
     },
     {
-      "src": "aianddesign",
-      "date": "2026-11-11",
-      "title": "New Product Launches, Fall 2026 Edition",
-      "url": "34786a04-b8e2-40b1-98f5-9e991c2c99e6",
-      "kind": "Episode"
-    },
-    {
       "src": "nng",
       "date": "2026-11-06",
       "title": "Agent Harness: Definition",
@@ -208,29 +208,24 @@
     "ansh": {
       "state": "social"
     },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "figma": {
+    "nng": {
       "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
     "designbetter": {
       "state": "ok",
       "feed": "https://designbetterpodcast.com/feed",
-      "count": 4
-    },
-    "shape": {
-      "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
-      "count": 0
-    },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
     "aiforux": {
@@ -243,25 +238,30 @@
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
-    "nng": {
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
+    },
+    "figma": {
       "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
-    "designwithai": {
-      "state": "none",
-      "error": "https://designwithai.beehiiv.com/: no feed link found",
-      "count": 0
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
     },
     "uxforai": {
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
     },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
+    "designwithai": {
+      "state": "none",
+      "error": "https://designwithai.beehiiv.com/: no feed link found",
+      "count": 0
     }
   }
 }
