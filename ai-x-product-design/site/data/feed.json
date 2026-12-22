@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-21T20:17:32.796Z",
+  "updated": "2026-12-22T17:59:46.229Z",
   "items": [
     {
+      "src": "tldr",
+      "date": "2026-12-22",
+      "title": "Perplexity Coding Agent 💻, Elyx Launch 🎨, Apple Photos Redesign 📸",
+      "url": "https://tldr.tech/design/2026-12-22",
+      "kind": "Daily digest"
+    },
+    {
       "src": "designbetter",
-      "date": "2026-12-21",
-      "title": "Day 20 & 21: Saul Bass and Samar Maakaroun",
-      "url": "https://designbetterpodcast.com/p/day-20-and-21-saul-bass-and-samar",
+      "date": "2026-12-22",
+      "title": "Day 22: Muriel Cooper",
+      "url": "https://designbetterpodcast.com/p/day-22-muriel-cooper",
       "kind": "Episode"
     },
     {
@@ -14,6 +21,13 @@
       "title": "WhatsApp Chat Bar 💬, TikTok Fined ⚖️, Figma Sites Shutdown 🌐",
       "url": "https://tldr.tech/design/2026-12-21",
       "kind": "Daily digest"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-21",
+      "title": "Day 20 & 21: Saul Bass and Samar Maakaroun",
+      "url": "https://designbetterpodcast.com/p/day-20-and-21-saul-bass-and-samar",
+      "kind": "Episode"
     },
     {
       "src": "designbetter",
@@ -30,11 +44,11 @@
       "kind": "Episode"
     },
     {
-      "src": "designbetter",
+      "src": "tldr",
       "date": "2026-12-18",
-      "title": "Day 18: Milton Glaser",
-      "url": "https://designbetterpodcast.com/p/day-18-milton-glaser",
-      "kind": "Episode"
+      "title": "OREA New Logo 🍪, Figma Agent in Slack 💬, Spotify Layout Revamp 🎧",
+      "url": "https://tldr.tech/design/2026-12-18",
+      "kind": "Daily digest"
     },
     {
       "src": "figma",
@@ -45,9 +59,9 @@
     },
     {
       "src": "tldr",
-      "date": "2026-12-18",
-      "title": "OREA New Logo 🍪, Figma Agent in Slack 💬, Spotify Layout Revamp 🎧",
-      "url": "https://tldr.tech/design/2026-12-18",
+      "date": "2026-12-17",
+      "title": "Google Flow Update 🎬, Adobe AI Off Switch 🎛️, New Euro Banknotes 💶",
+      "url": "https://tldr.tech/design/2026-12-17",
       "kind": "Daily digest"
     },
     {
@@ -65,25 +79,11 @@
       "kind": "Episode"
     },
     {
-      "src": "tldr",
-      "date": "2026-12-17",
-      "title": "Google Flow Update 🎬, Adobe AI Off Switch 🎛️, New Euro Banknotes 💶",
-      "url": "https://tldr.tech/design/2026-12-17",
-      "kind": "Daily digest"
-    },
-    {
       "src": "expo",
       "date": "2026-12-16",
       "title": "Agentic mobile testing with Momentic and Expo CI",
       "url": "https://expo.dev/blog/agentic-mobile-testing-momentic-expo-ci",
       "kind": "Post"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-16",
-      "title": "Apple Watch Redesign ⌚, F1’s 2028 AI Rules 🏎️, Hercules Raises $41M 💰",
-      "url": "https://tldr.tech/design/2026-12-16",
-      "kind": "Daily digest"
     },
     {
       "src": "figma",
@@ -208,20 +208,20 @@
     "ansh": {
       "state": "social"
     },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
-      "count": 4
-    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "shape": {
-      "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
-      "count": 0
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
+      "count": 4
     },
     "designbetter": {
       "state": "ok",
@@ -238,29 +238,29 @@
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
+    "shape": {
+      "state": "none",
+      "error": "https://www.shapeof.ai/: no feed link found",
+      "count": 0
+    },
     "nng": {
       "state": "ok",
       "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
-    },
-    "designwithai": {
-      "state": "none",
-      "error": "https://designwithai.beehiiv.com/: no feed link found",
-      "count": 0
     },
     "aianddesign": {
       "state": "ok",
       "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
     },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
     "uxforai": {
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
+      "count": 0
+    },
+    "designwithai": {
+      "state": "none",
+      "error": "https://designwithai.beehiiv.com/: no feed link found",
       "count": 0
     }
   }
