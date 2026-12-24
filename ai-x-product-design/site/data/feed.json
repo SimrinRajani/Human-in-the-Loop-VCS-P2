@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-23T17:56:06.787Z",
+  "updated": "2026-12-24T17:48:19.126Z",
   "items": [
     {
-      "src": "tldr",
+      "src": "designbetter",
+      "date": "2026-12-24",
+      "title": "Happy Holidays from Design Better!",
+      "url": "https://designbetterpodcast.com/p/happy-holidays-from-design-better",
+      "kind": "Episode"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-24",
+      "title": "Day 24: Aaron Douglas",
+      "url": "https://designbetterpodcast.com/p/day-24-aaron-douglas",
+      "kind": "Episode"
+    },
+    {
+      "src": "designbetter",
       "date": "2026-12-23",
-      "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
-      "url": "https://tldr.tech/design/2026-12-23",
-      "kind": "Daily digest"
+      "title": "Rewind: Luis Mendo: Designer turned illustrator on making things that could only come from you",
+      "url": "https://designbetterpodcast.com/p/rewind-luis-mendo",
+      "kind": "Episode"
     },
     {
       "src": "designbetter",
@@ -17,17 +31,17 @@
     },
     {
       "src": "tldr",
+      "date": "2026-12-23",
+      "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
+      "url": "https://tldr.tech/design/2026-12-23",
+      "kind": "Daily digest"
+    },
+    {
+      "src": "tldr",
       "date": "2026-12-22",
       "title": "Perplexity Coding Agent 💻, Elyx Launch 🎨, Apple Photos Redesign 📸",
       "url": "https://tldr.tech/design/2026-12-22",
       "kind": "Daily digest"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-22",
-      "title": "Day 22: Muriel Cooper",
-      "url": "https://designbetterpodcast.com/p/day-22-muriel-cooper",
-      "kind": "Episode"
     },
     {
       "src": "tldr",
@@ -35,20 +49,6 @@
       "title": "WhatsApp Chat Bar 💬, TikTok Fined ⚖️, Figma Sites Shutdown 🌐",
       "url": "https://tldr.tech/design/2026-12-21",
       "kind": "Daily digest"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-21",
-      "title": "Day 20 & 21: Saul Bass and Samar Maakaroun",
-      "url": "https://designbetterpodcast.com/p/day-20-and-21-saul-bass-and-samar",
-      "kind": "Episode"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-19",
-      "title": "Day 19: David Carson",
-      "url": "https://designbetterpodcast.com/p/day-19-david-carson",
-      "kind": "Episode"
     },
     {
       "src": "tldr",
@@ -208,19 +208,9 @@
     "ansh": {
       "state": "social"
     },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
     "nng": {
@@ -233,9 +223,19 @@
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
     "figma": {
       "state": "ok",
       "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
+    },
+    "aiforux": {
+      "state": "kept",
+      "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
     "designlab": {
@@ -248,20 +248,20 @@
       "error": "https://www.shapeof.ai/: no feed link found",
       "count": 0
     },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
+    "designwithai": {
+      "state": "none",
+      "error": "https://designwithai.beehiiv.com/: no feed link found",
+      "count": 0
     },
     "uxforai": {
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
     },
-    "designwithai": {
-      "state": "none",
-      "error": "https://designwithai.beehiiv.com/: no feed link found",
-      "count": 0
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
     }
   }
 }
