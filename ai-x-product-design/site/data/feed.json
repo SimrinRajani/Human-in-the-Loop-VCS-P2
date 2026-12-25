@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:48:19.126Z",
+  "updated": "2026-12-25T17:49:28.147Z",
   "items": [
     {
       "src": "designbetter",
@@ -16,6 +16,13 @@
       "kind": "Episode"
     },
     {
+      "src": "tldr",
+      "date": "2026-12-23",
+      "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
+      "url": "https://tldr.tech/design/2026-12-23",
+      "kind": "Daily digest"
+    },
+    {
       "src": "designbetter",
       "date": "2026-12-23",
       "title": "Rewind: Luis Mendo: Designer turned illustrator on making things that could only come from you",
@@ -28,13 +35,6 @@
       "title": "Day 23: Giorgia Lupi",
       "url": "https://designbetterpodcast.com/p/day-23-giorgia-lupi",
       "kind": "Episode"
-    },
-    {
-      "src": "tldr",
-      "date": "2026-12-23",
-      "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
-      "url": "https://tldr.tech/design/2026-12-23",
-      "kind": "Daily digest"
     },
     {
       "src": "tldr",
@@ -213,24 +213,14 @@
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "nng": {
-      "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
-      "count": 4
-    },
-    "designbetter": {
-      "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
-      "count": 4
-    },
     "tldr": {
       "state": "ok",
       "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
-    "figma": {
+    "designbetter": {
       "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
     "aiforux": {
@@ -243,10 +233,25 @@
       "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
+    "nng": {
+      "state": "ok",
+      "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
+    },
     "shape": {
       "state": "none",
       "error": "https://www.shapeof.ai/: no feed link found",
       "count": 0
+    },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
+      "count": 4
+    },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
+      "count": 4
     },
     "designwithai": {
       "state": "none",
@@ -257,11 +262,6 @@
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
-    },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
     }
   }
 }
