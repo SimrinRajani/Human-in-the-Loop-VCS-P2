@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:33:18.755Z",
+  "updated": "2026-12-29T18:54:51.888Z",
   "items": [
     {
       "src": "designbetter",
@@ -14,6 +14,13 @@
       "title": "Day 24: Aaron Douglas",
       "url": "https://designbetterpodcast.com/p/day-24-aaron-douglas",
       "kind": "Episode"
+    },
+    {
+      "src": "tldr",
+      "date": "2026-12-23",
+      "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
+      "url": "https://tldr.tech/design/2026-12-23",
+      "kind": "Daily digest"
     },
     {
       "src": "designbetter",
@@ -31,13 +38,6 @@
     },
     {
       "src": "tldr",
-      "date": "2026-12-23",
-      "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
-      "url": "https://tldr.tech/design/2026-12-23",
-      "kind": "Daily digest"
-    },
-    {
-      "src": "tldr",
       "date": "2026-12-22",
       "title": "Perplexity Coding Agent 💻, Elyx Launch 🎨, Apple Photos Redesign 📸",
       "url": "https://tldr.tech/design/2026-12-22",
@@ -51,18 +51,18 @@
       "kind": "Daily digest"
     },
     {
-      "src": "figma",
-      "date": "2026-12-18",
-      "title": "Jeetu Patel’s 10 rules for building AI products at scale",
-      "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
-      "kind": "Article"
-    },
-    {
       "src": "tldr",
       "date": "2026-12-18",
       "title": "OREA New Logo 🍪, Figma Agent in Slack 💬, Spotify Layout Revamp 🎧",
       "url": "https://tldr.tech/design/2026-12-18",
       "kind": "Daily digest"
+    },
+    {
+      "src": "figma",
+      "date": "2026-12-18",
+      "title": "Jeetu Patel’s 10 rules for building AI products at scale",
+      "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+      "kind": "Article"
     },
     {
       "src": "figma",
@@ -208,11 +208,6 @@
     "ansh": {
       "state": "social"
     },
-    "figma": {
-      "state": "ok",
-      "feed": "https://www.figma.com/blog/feed/atom.xml",
-      "count": 4
-    },
     "nng": {
       "state": "ok",
       "feed": "https://www.nngroup.com/feed/rss/",
@@ -223,9 +218,9 @@
       "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
-    "designbetter": {
+    "tldr": {
       "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
+      "feed": "https://tldr.tech/api/rss/design",
       "count": 4
     },
     "aiforux": {
@@ -233,9 +228,14 @@
       "error": "https://aiforux.substack.com/: HTTP 403",
       "count": 4
     },
-    "tldr": {
+    "designbetter": {
       "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
+      "feed": "https://designbetterpodcast.com/feed",
+      "count": 4
+    },
+    "figma": {
+      "state": "ok",
+      "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
     "designlab": {
@@ -253,15 +253,15 @@
       "error": "https://designwithai.beehiiv.com/: no feed link found",
       "count": 0
     },
-    "uxforai": {
-      "state": "none",
-      "error": "https://uxforai.com/: no feed link found",
-      "count": 0
-    },
     "aianddesign": {
       "state": "ok",
       "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
+    },
+    "uxforai": {
+      "state": "none",
+      "error": "https://uxforai.com/: no feed link found",
+      "count": 0
     }
   }
 }
