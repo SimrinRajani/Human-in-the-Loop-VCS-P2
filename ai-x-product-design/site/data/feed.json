@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-29T18:54:51.888Z",
+  "updated": "2026-12-30T23:06:01.838Z",
   "items": [
+    {
+      "src": "aiforux",
+      "date": "2026-12-27",
+      "title": "December 21 - December 27 Round Up: AI Evals for Designers, Designing in Fabric, Redefining Design Work",
+      "url": "https://aiforux.substack.com/p/21-december-27-december-round-up",
+      "kind": "Post"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-24",
@@ -49,6 +56,13 @@
       "title": "WhatsApp Chat Bar 💬, TikTok Fined ⚖️, Figma Sites Shutdown 🌐",
       "url": "https://tldr.tech/design/2026-12-21",
       "kind": "Daily digest"
+    },
+    {
+      "src": "aiforux",
+      "date": "2026-12-20",
+      "title": "December 14 - December 20 Round Up: AI Isn’t to Blame, Avoiding AI Slop, Figma Make vs Lovable",
+      "url": "https://aiforux.substack.com/p/december-14-december-20-round-up",
+      "kind": "Post"
     },
     {
       "src": "tldr",
@@ -128,13 +142,6 @@
       "kind": "Episode"
     },
     {
-      "src": "aiforux",
-      "date": "2026-12-06",
-      "title": "November 30 - December 6 Round Up: AI and Team Collaboration, Value of Designers, Startup Design OS",
-      "url": "https://aiforux.substack.com/p/november-30-december-6-round-up-ai",
-      "kind": "Post"
-    },
-    {
       "src": "expo",
       "date": "2026-12-03",
       "title": "How I QA my dad's business app with a swarm of AI agents on Expo",
@@ -147,13 +154,6 @@
       "title": "Double Diamond Dead?, AI Necessary Audit, AI Costs in the UI, Anthropic's Working with AI Report",
       "url": "29d4bcf5-7898-4470-a2f8-5cb6da252e84",
       "kind": "Episode"
-    },
-    {
-      "src": "aiforux",
-      "date": "2026-11-29",
-      "title": "November 23 - November 29 Round Up: Rethinking Design Taste, User Advocacy, The New Illiteracy",
-      "url": "https://aiforux.substack.com/p/november-23-november-29-round-up",
-      "kind": "Post"
     },
     {
       "src": "nng",
@@ -177,18 +177,18 @@
       "kind": "Episode"
     },
     {
-      "src": "nng",
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
-    },
-    {
       "src": "expo",
       "date": "2026-11-13",
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
+    },
+    {
+      "src": "nng",
+      "date": "2026-11-13",
+      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "nng",
@@ -208,11 +208,6 @@
     "ansh": {
       "state": "social"
     },
-    "nng": {
-      "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
-      "count": 4
-    },
     "expo": {
       "state": "ok",
       "feed": "https://expo.dev/blog/rss.xml",
@@ -224,13 +219,18 @@
       "count": 4
     },
     "aiforux": {
-      "state": "kept",
-      "error": "https://aiforux.substack.com/: HTTP 403",
+      "state": "ok",
+      "feed": "https://aiforux.substack.com/feed",
       "count": 4
     },
-    "designbetter": {
+    "shape": {
+      "state": "none",
+      "error": "feed had no recent matching posts",
+      "count": 0
+    },
+    "nng": {
       "state": "ok",
-      "feed": "https://designbetterpodcast.com/feed",
+      "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
     "figma": {
@@ -238,15 +238,10 @@
       "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
-    "designlab": {
-      "state": "none",
-      "error": "https://designlab.com/blog: no feed link found",
-      "count": 0
-    },
-    "shape": {
-      "state": "none",
-      "error": "https://www.shapeof.ai/: no feed link found",
-      "count": 0
+    "designbetter": {
+      "state": "ok",
+      "feed": "https://designbetterpodcast.com/feed",
+      "count": 4
     },
     "designwithai": {
       "state": "none",
@@ -257,6 +252,11 @@
       "state": "ok",
       "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
+    },
+    "designlab": {
+      "state": "none",
+      "error": "https://designlab.com/blog: no feed link found",
+      "count": 0
     },
     "uxforai": {
       "state": "none",
