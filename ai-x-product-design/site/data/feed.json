@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31T18:51:41.561Z",
+  "updated": "2027-01-01T18:53:53.251Z",
   "items": [
+    {
+      "src": "designbetter",
+      "date": "2026-12-31",
+      "title": "Design Better: Our Top 15 Episodes of 2026",
+      "url": "https://designbetterpodcast.com/p/design-better-our-top-15-episodes",
+      "kind": "Episode"
+    },
     {
       "src": "aiforux",
       "date": "2026-12-27",
@@ -27,13 +34,6 @@
       "date": "2026-12-23",
       "title": "Rewind: Luis Mendo: Designer turned illustrator on making things that could only come from you",
       "url": "https://designbetterpodcast.com/p/rewind-luis-mendo",
-      "kind": "Episode"
-    },
-    {
-      "src": "designbetter",
-      "date": "2026-12-23",
-      "title": "Day 23: Giorgia Lupi",
-      "url": "https://designbetterpodcast.com/p/day-23-giorgia-lupi",
       "kind": "Episode"
     },
     {
@@ -177,18 +177,18 @@
       "kind": "Episode"
     },
     {
-      "src": "expo",
-      "date": "2026-11-13",
-      "title": "How to set up agentic workflows on Expo",
-      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
-      "kind": "Post"
-    },
-    {
       "src": "nng",
       "date": "2026-11-13",
       "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
       "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
       "kind": "Article"
+    },
+    {
+      "src": "expo",
+      "date": "2026-11-13",
+      "title": "How to set up agentic workflows on Expo",
+      "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
+      "kind": "Post"
     },
     {
       "src": "nng",
@@ -218,19 +218,14 @@
       "feed": "https://designbetterpodcast.com/feed",
       "count": 4
     },
+    "nng": {
+      "state": "ok",
+      "feed": "https://www.nngroup.com/feed/rss/",
+      "count": 4
+    },
     "tldr": {
       "state": "ok",
       "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
-      "count": 4
-    },
-    "aiforux": {
-      "state": "ok",
-      "feed": "https://aiforux.substack.com/feed",
       "count": 4
     },
     "figma": {
@@ -238,14 +233,19 @@
       "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
-    "designlab": {
-      "state": "none",
-      "error": "https://designlab.com/blog: no feed link found",
-      "count": 0
-    },
-    "nng": {
+    "aiforux": {
       "state": "ok",
-      "feed": "https://www.nngroup.com/feed/rss/",
+      "feed": "https://aiforux.substack.com/feed",
+      "count": 4
+    },
+    "expo": {
+      "state": "ok",
+      "feed": "https://expo.dev/blog/rss.xml",
+      "count": 4
+    },
+    "aianddesign": {
+      "state": "ok",
+      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
       "count": 4
     },
     "designwithai": {
@@ -253,15 +253,15 @@
       "error": "https://designwithai.beehiiv.com/: HTTP 404",
       "count": 0
     },
+    "designlab": {
+      "state": "none",
+      "error": "https://designlab.com/blog: no feed link found",
+      "count": 0
+    },
     "uxforai": {
       "state": "none",
       "error": "https://uxforai.com/: no feed link found",
       "count": 0
-    },
-    "aianddesign": {
-      "state": "ok",
-      "feed": "https://api.riverside.fm/hosting/8P3kTQz9.rss",
-      "count": 4
     }
   }
 }
