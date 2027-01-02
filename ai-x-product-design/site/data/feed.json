@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-01T18:53:53.251Z",
+  "updated": "2027-01-02T17:27:04.176Z",
   "items": [
+    {
+      "src": "aiforux",
+      "date": "2027-01-01",
+      "title": "2026 in Review: The AI Bill Is Coming Due",
+      "url": "https://aiforux.substack.com/p/2026-in-review-the-ai-bill-is-coming",
+      "kind": "Post"
+    },
     {
       "src": "designbetter",
       "date": "2026-12-31",
@@ -30,18 +37,18 @@
       "kind": "Episode"
     },
     {
-      "src": "designbetter",
-      "date": "2026-12-23",
-      "title": "Rewind: Luis Mendo: Designer turned illustrator on making things that could only come from you",
-      "url": "https://designbetterpodcast.com/p/rewind-luis-mendo",
-      "kind": "Episode"
-    },
-    {
       "src": "tldr",
       "date": "2026-12-23",
       "title": "Meta Muse Video 2 🎬, Claude Widgets 📱, WhatsApp Email Alerts 📩",
       "url": "https://tldr.tech/design/2026-12-23",
       "kind": "Daily digest"
+    },
+    {
+      "src": "designbetter",
+      "date": "2026-12-23",
+      "title": "Rewind: Luis Mendo: Designer turned illustrator on making things that could only come from you",
+      "url": "https://designbetterpodcast.com/p/rewind-luis-mendo",
+      "kind": "Episode"
     },
     {
       "src": "tldr",
@@ -128,13 +135,6 @@
       "kind": "Article"
     },
     {
-      "src": "aiforux",
-      "date": "2026-12-10",
-      "title": "One Way vs. Two Way Doors In The Age of AI: Here’s The Checklist",
-      "url": "https://aiforux.substack.com/p/one-way-vs-two-way-doors-in-the-age",
-      "kind": "Post"
-    },
-    {
       "src": "aianddesign",
       "date": "2026-12-08",
       "title": "The Two Frontiers of Intelligence, AI Forms, How to Use AI for Creative Work",
@@ -177,18 +177,18 @@
       "kind": "Episode"
     },
     {
-      "src": "nng",
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "kind": "Article"
-    },
-    {
       "src": "expo",
       "date": "2026-11-13",
       "title": "How to set up agentic workflows on Expo",
       "url": "https://expo.dev/blog/how-to-set-up-agentic-workflows",
       "kind": "Post"
+    },
+    {
+      "src": "nng",
+      "date": "2026-11-13",
+      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
+      "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "kind": "Article"
     },
     {
       "src": "nng",
@@ -213,6 +213,16 @@
       "error": "feed had no recent matching posts",
       "count": 0
     },
+    "tldr": {
+      "state": "ok",
+      "feed": "https://tldr.tech/api/rss/design",
+      "count": 4
+    },
+    "expo": {
+      "state": "ok",
+      "feed": "https://expo.dev/blog/rss.xml",
+      "count": 4
+    },
     "designbetter": {
       "state": "ok",
       "feed": "https://designbetterpodcast.com/feed",
@@ -223,24 +233,19 @@
       "feed": "https://www.nngroup.com/feed/rss/",
       "count": 4
     },
-    "tldr": {
-      "state": "ok",
-      "feed": "https://tldr.tech/api/rss/design",
-      "count": 4
-    },
     "figma": {
       "state": "ok",
       "feed": "https://www.figma.com/blog/feed/atom.xml",
       "count": 4
     },
+    "designlab": {
+      "state": "none",
+      "error": "https://designlab.com/blog: no feed link found",
+      "count": 0
+    },
     "aiforux": {
       "state": "ok",
       "feed": "https://aiforux.substack.com/feed",
-      "count": 4
-    },
-    "expo": {
-      "state": "ok",
-      "feed": "https://expo.dev/blog/rss.xml",
       "count": 4
     },
     "aianddesign": {
@@ -251,11 +256,6 @@
     "designwithai": {
       "state": "none",
       "error": "https://designwithai.beehiiv.com/: HTTP 404",
-      "count": 0
-    },
-    "designlab": {
-      "state": "none",
-      "error": "https://designlab.com/blog: no feed link found",
       "count": 0
     },
     "uxforai": {
